@@ -1,96 +1,123 @@
-<!-- Header Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hey%20I'm%20Siddhesh!%20&fontSize=50&fontAlignY=35&animation=fadeIn" width="100%"/>
+<div align="center">
+
+<!-- Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:264653,50:2a9d8f,100:e76f51&height=190&section=header&text=Siddhesh%20Dicholkar&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Siddhesh Dicholkar header"/>
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2A9D8F&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student;Full+Stack+Web+%26+App+Developer;AI+%26+Machine+Learning+Enthusiast;Team+Lead+%7C+UptoSkill;Building+projects+that+solve+real+problems" alt="Typing introduction"/>
+</p>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=SiddheshSD&label=PROFILE%20VIEWS&color=e76f51&style=for-the-badge" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/SiddheshSD?label=FOLLOWERS&style=for-the-badge&color=2a9d8f" alt="GitHub followers"/>
+</p>
+
+</div>
+
+---
+
+## 👋 About Me
+
+I'm **Siddhesh Dicholkar**, a final-year Computer Engineering student who enjoys turning ideas into practical web, mobile, and AI-powered applications. I like exploring new technologies, building things hands-on, and learning by solving real-world problems.
+
+- 🎓 Final-year Computer Engineering student
+- 💻 Interested in Full Stack Development and application development
+- 🤖 Exploring Artificial Intelligence, Machine Learning, and Generative AI
+- 🧑‍💼 Team Lead at **UptoSkill**, leading a team of 30 interns
+- 🚀 SIH 2025 finalist
+- 🧩 Problem solver, quick learner, and technology enthusiast
+
+---
+
+## 🚀 Things I've Built
+
+Here are some projects I've worked on across web development, AI, and IoT.
+
+| Project | What it does |
+|---|---|
+| **SNARP** | Worked on a real-world project during my UptoSkill internship, collaborating with and leading a team of interns. |
+| **Gesture Control System** | Uses Python, OpenCV, and MediaPipe to control system actions through hand gestures. |
+| **Assignment Manager App** | Android application to help manage and organize academic assignments. |
+| **IoT Home Automation** | ESP32-based project to control home appliances. |
+| **Wireless Remote Car** | Built an ESP32-based remote-controlled car using an L298N motor driver. |
+| **3D Pac-Man** | A 3D Pac-Man game developed using Unity. |
+
+---
+
+## 🧰 My Toolbox
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Full+Stack+Web+%26+App+Developer;Machine+Learning+%26+AI+Enthusiast;Vibe+Coder+%7C+Agentic+AI+Builder;Building+High-Performance+Apps+with+AI" alt="Typing SVG" />
+  <strong>Languages & Web Development</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,express&perline=9" alt="Languages and web development tools"/>
 </p>
-
----
-
-## ᴀʙᴏᴜᴛ ᴍᴇ
-
-I'm **Siddhesh Dicholkar**, a passionate Computer Engineering student who loves building high-performance web and mobile apps using cutting-edge tools — from traditional full-stack development to **Generative AI**, **Vibe Coding**, and **Agentic AI workflows**.
-
-- Currently pursuing Computer Engineering 
-- Full Stack Web Developer (Frontend + Backend)
-- Machine Learning & AI Enthusiast
-- High-performance app builder using **Agentic Coding** & **Vibe Coding**
-- Building with **Antigravity**, **Stitch**, and modern agentic IDEs
-- Always learning — every day is a new opportunity to grow
-
-[![Profile Views](https://komarev.com/ghpvc/?username=SiddheshSD&label=Profile%20views&color=6C63FF&style=for-the-badge&logo=star)](https://github.com/SiddheshSD)
-
----
-
-## ᴛᴇᴄʜ sᴛᴀᴄᴋ & ᴛᴏᴏʟs
-
-### Languages & Frameworks
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,express,django,flask&theme=dark" />
-</p>
-
-### Databases & Cloud
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,firebase,aws,vercel&theme=dark" />
-</p>
-
-### AI / ML & Agentic Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Generative_AI-FF6B6B?style=for-the-badge&logo=claude&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Vibe_Coding-6C63FF?style=for-the-badge&logo=lightning&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Antigravity-00D4FF?style=for-the-badge&logo=rocket&logoColor=black"/>
-</p>
-
-### Dev Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,postman&theme=dark" />
-</p>
-
----
-
-## ᴄᴏɴᴛʀɪʙᴜᴛɪᴏɴ ɢʀᴀᴘʜ
-
-[![Siddhesh's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SiddheshSD&bg_color=1a1b27&color=6C63FF&line=c56a90&point=ffeb95&area=false&hide_border=false)](https://github.com/SiddheshSD)
-
----
-
-## ɢɪᴛʜᴜʙ sᴛᴀᴛs
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SiddheshSD&theme=tokyonight&hide_border=true" height="400" alt="Streak Stats" />
+  <strong>Databases & Backend</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,flask&perline=8" alt="Databases and backend tools"/>
+</p>
+
+<p align="center">
+  <strong>AI / ML & Computer Vision</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&perline=8" alt="AI and machine learning tools"/>
+</p>
+
+<p align="center">
+  <strong>Tools & Platforms</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,postman,figma,arduino&perline=8" alt="Developer tools and platforms"/>
 </p>
 
 ---
 
-## ᴛʜᴏᴜɢʜᴛ ᴏꜰ ᴛʜᴇ ᴅᴀʏ
+## 📊 GitHub Stats
 
-![Quote](https://readme-daily-quotes.vercel.app/api?author=Steve%20Jobs&quote=The%20only%20way%20to%20do%20great%20work%20is%20to%20love%20what%20you%20do.&theme=dark&bg_color=1a1b27&author_color=ffeb95&accent_color=c56a90)
+<div align="center">
 
----
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SiddheshSD&show_icons=true&theme=default&hide_border=true&bg_color=F6EFE3&title_color=E76F51&icon_color=2A9D8F&text_color=264653" alt="Siddhesh's GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SiddheshSD&layout=compact&langs_count=8&theme=default&hide_border=true&bg_color=F6EFE3&title_color=E76F51&text_color=264653" alt="Most used languages"/>
 
-## ᴄᴏɴɴᴇᴄᴛ ᴡɪᴛʜ ᴍᴇ
+<br/>
 
-<p align="left">
-  <a href="mailto:SiddheshDicholkar2005@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/siddhesh-dicholkar" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/siddhesh_005/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/SiddheshSD" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<img src="https://streak-stats.demolab.com?user=SiddheshSD&theme=default&hide_border=true&background=F6EFE3&ring=E76F51&fire=F4A261&currStreakLabel=E76F51&sideLabels=2A9D8F&dates=6B5A48" alt="GitHub contribution streak"/>
+
+</div>
 
 ---
 
-<!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=65&section=footer" width="100%"/>
+## 📈 Contribution Graph
+
+<div align="center">
+
+[![Siddhesh's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SiddheshSD&bg_color=f6efe3&color=264653&line=e76f51&point=2a9d8f&area=true&hide_border=true)](https://github.com/SiddheshSD)
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/SiddheshSD">
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/siddhesh-dicholkar">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:SiddheshDicholkar2005@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://www.instagram.com/siddhesh_005/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+*Always building. Always learning. Always improving.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:264653,50:2a9d8f,100:e76f51&height=90&section=footer" width="100%" alt="Footer wave"/>
+
+</div>
